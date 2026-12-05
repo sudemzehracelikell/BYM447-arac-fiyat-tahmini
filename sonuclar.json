@@ -1,0 +1,835 @@
+{
+ "ham_satir": 8128,
+ "ham_sutun": 13,
+ "tekrar": 1202,
+ "eksik_yil_medyan": 2008.0,
+ "tam_yil_medyan": 2015.0,
+ "eksik_fiyat_medyan": 180000.0,
+ "tam_fiyat_medyan": 450000.0,
+ "sifir_kmpl": 17,
+ "sifir_bhp": 6,
+ "kmkg": 88,
+ "tekrarsiz_satir": 6926,
+ "marka_tekrar": [
+  {
+   "marka": "Maruti",
+   "önce": 2448,
+   "sonra": 2165,
+   "kalan_%": 88.0
+  },
+  {
+   "marka": "Hyundai",
+   "önce": 1415,
+   "sonra": 1267,
+   "kalan_%": 90.0
+  },
+  {
+   "marka": "BMW",
+   "önce": 120,
+   "sonra": 47,
+   "kalan_%": 39.0
+  },
+  {
+   "marka": "Volvo",
+   "önce": 67,
+   "sonra": 9,
+   "kalan_%": 13.0
+  },
+  {
+   "marka": "Jaguar",
+   "önce": 71,
+   "sonra": 8,
+   "kalan_%": 11.0
+  },
+  {
+   "marka": "Lexus",
+   "önce": 34,
+   "sonra": 1,
+   "kalan_%": 3.0
+  }
+ ],
+ "tek_arac_markalar": [
+  "Lexus",
+  "Ashok",
+  "Opel",
+  "Peugeot"
+ ],
+ "marka_sayisi": 32,
+ "aykiri_tablo": [
+  {
+   "degisken": "km_driven",
+   "min": 1.0,
+   "medyan": 70000.0,
+   "max": 2360457.0,
+   "carpiklik": 11.76,
+   "iqr_aykiri": 167
+  },
+  {
+   "degisken": "mileage_sayi",
+   "min": 9.0,
+   "medyan": 19.4,
+   "max": 42.0,
+   "carpiklik": 0.03,
+   "iqr_aykiri": 1
+  },
+  {
+   "degisken": "engine_sayi",
+   "min": 624.0,
+   "medyan": 1248.0,
+   "max": 3604.0,
+   "carpiklik": 1.22,
+   "iqr_aykiri": 1207
+  },
+  {
+   "degisken": "max_power_sayi",
+   "min": 32.8,
+   "medyan": 81.83,
+   "max": 400.0,
+   "carpiklik": 1.71,
+   "iqr_aykiri": 304
+  },
+  {
+   "degisken": "selling_price",
+   "min": 29999.0,
+   "medyan": 400000.0,
+   "max": 10000000.0,
+   "carpiklik": 5.57,
+   "iqr_aykiri": 328
+  }
+ ],
+ "fiyat_carpiklik": 5.57,
+ "logfiyat_carpiklik": -0.16,
+ "eksik": {
+  "mileage_sayi": 310,
+  "engine_sayi": 208,
+  "max_power_sayi": 209,
+  "seats": 208
+ },
+ "korelasyon": {
+  "year": 0.719,
+  "km_driven": -0.188,
+  "mileage_sayi": 0.016,
+  "engine_sayi": 0.474,
+  "max_power_sayi": 0.655,
+  "seats": 0.267
+ },
+ "egitim_n": 5540,
+ "test_n": 1386,
+ "lin_logsuz_rmse": 274663.46214104583,
+ "lin_log_rmse": 187035.64775773534,
+ "lin_log_katlar": [
+  235887.0,
+  188901.0,
+  189813.0,
+  163329.0,
+  157248.0
+ ],
+ "lin_logsuz_katlar": [
+  326729.0,
+  293409.0,
+  225386.0,
+  225901.0,
+  301893.0
+ ],
+ "model_tablo": [
+  {
+   "model": "Referans (ortalama)",
+   "parametre": "-",
+   "rmse": 544075.7325,
+   "rmse_std": 69951.0694,
+   "mae": 283095.6415,
+   "r2": -0.0645,
+   "tur": "referans"
+  },
+  {
+   "model": "Doğrusal Regresyon",
+   "parametre": "-",
+   "rmse": 187035.6478,
+   "rmse_std": 27737.8573,
+   "mae": 96289.5157,
+   "r2": 0.8723,
+   "tur": "yöntem"
+  },
+  {
+   "model": "Ridge",
+   "parametre": "alpha=0.01",
+   "rmse": 187119.5399,
+   "rmse_std": 28062.3347,
+   "mae": 96236.0119,
+   "r2": 0.8721,
+   "tur": "doğrusal varyant"
+  },
+  {
+   "model": "Lasso",
+   "parametre": "alpha=1e-05",
+   "rmse": 187310.0403,
+   "rmse_std": 27541.8608,
+   "mae": 96263.5326,
+   "r2": 0.872,
+   "tur": "doğrusal varyant"
+  },
+  {
+   "model": "k-NN",
+   "parametre": "n_neighbors=5, weights=distance",
+   "rmse": 200067.0085,
+   "rmse_std": 22463.3241,
+   "mae": 92545.686,
+   "r2": 0.8516,
+   "tur": "yöntem"
+  },
+  {
+   "model": "Karar Ağacı",
+   "parametre": "max_depth=None, min_samples_leaf=5",
+   "rmse": 207697.7048,
+   "rmse_std": 39233.043,
+   "mae": 95211.955,
+   "r2": 0.8391,
+   "tur": "yöntem"
+  },
+  {
+   "model": "Random Forest",
+   "parametre": "max_depth=None, min_samples_leaf=1",
+   "rmse": 176067.1614,
+   "rmse_std": 37881.091,
+   "mae": 80436.8241,
+   "r2": 0.8842,
+   "tur": "yöntem"
+  }
+ ],
+ "rf_lin_kat": {
+  "rf": [
+   195852.0,
+   163537.0,
+   149047.0,
+   132560.0,
+   239340.0
+  ],
+  "lin": [
+   235887.0,
+   188901.0,
+   189813.0,
+   163329.0,
+   157248.0
+  ],
+  "rf_daha_iyi_kat": 4
+ },
+ "kat_pahali_arac": {
+  "kat": 5,
+  "isim": "Volvo XC90 T8 Excellence BSIV",
+  "fiyat": 10000000.0,
+  "egitim_max": 6523000.0
+ },
+ "test": {
+  "rmse": 129108.96848664244,
+  "mae": 73199.85763089563,
+  "r2": 0.923996890337053,
+  "medyan_yuzde_hata": 12.863028308128818,
+  "ref_rmse": 481792.4745126969,
+  "ref_mae": 260536.5165152845
+ },
+ "rf_onem": {
+  "year": 49.9,
+  "max_power_sayi": 33.4,
+  "engine_sayi": 5.2,
+  "brand": 3.7,
+  "km_driven": 2.9,
+  "mileage_sayi": 2.4,
+  "owner": 0.8,
+  "seats": 0.7,
+  "fuel": 0.7,
+  "transmission": 0.2,
+  "seller_type": 0.2
+ },
+ "katsayi_sayisal": {
+  "year": 57.5,
+  "km_driven": -4.0,
+  "mileage_sayi": -0.6,
+  "engine_sayi": 9.1,
+  "max_power_sayi": 30.1,
+  "seats": 4.1
+ },
+ "olcek_std": {
+  "year": 4.096892721211049,
+  "km_driven": 52812.23517433418,
+  "mileage_sayi": 3.8435805030683095,
+  "engine_sayi": 493.2498202291297,
+  "max_power_sayi": 31.81469410417961,
+  "seats": 0.983027917011225
+ },
+ "katsayi_secili": {
+  "owner_Second Owner": -8.0,
+  "owner_Third Owner": -11.2,
+  "transmission_Manual": -6.8
+ },
+ "yil_etki": 11.72585933007042,
+ "guc_etki10": 8.622466234210302,
+ "ablasyon": [
+  {
+   "deneme": "Tüm ön işleme (referans)",
+   "rmse": 176067.1614,
+   "rmse_std": 37881.091,
+   "mae": 80436.8241,
+   "r2": 0.8842,
+   "fark_rmse": 0.0,
+   "kotulesen_kat": 0
+  },
+  {
+   "deneme": "Hedefte log dönüşümü yok",
+   "rmse": 177800.4309,
+   "rmse_std": 26712.1972,
+   "mae": 81857.0672,
+   "r2": 0.8822,
+   "fark_rmse": 1733.2696,
+   "kotulesen_kat": 3
+  },
+  {
+   "deneme": "One-hot yerine sıra kodlama",
+   "rmse": 179547.0602,
+   "rmse_std": 37336.3075,
+   "mae": 81572.367,
+   "r2": 0.8797,
+   "fark_rmse": 3479.8989,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "Marka özelliği yok",
+   "rmse": 180088.8929,
+   "rmse_std": 37414.8782,
+   "mae": 82507.3521,
+   "r2": 0.8788,
+   "fark_rmse": 4021.7315,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "Ölçekleme yok",
+   "rmse": 177016.1874,
+   "rmse_std": 37418.5075,
+   "mae": 80548.8804,
+   "r2": 0.883,
+   "fark_rmse": 949.026,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "Medyan yerine ortalama ile doldurma",
+   "rmse": 176303.7221,
+   "rmse_std": 36935.4878,
+   "mae": 80587.5705,
+   "r2": 0.8839,
+   "fark_rmse": 236.5607,
+   "kotulesen_kat": 3
+  },
+  {
+   "deneme": "0 kmpl/bhp düzeltmesi yok",
+   "rmse": 176542.8073,
+   "rmse_std": 35477.0202,
+   "mae": 80537.3111,
+   "r2": 0.8838,
+   "fark_rmse": 475.6459,
+   "kotulesen_kat": 2
+  },
+  {
+   "deneme": "km/kg birim düzeltmesi yok",
+   "rmse": 176705.6114,
+   "rmse_std": 36997.1505,
+   "mae": 80556.0442,
+   "r2": 0.8833,
+   "fark_rmse": 638.45,
+   "kotulesen_kat": 3
+  }
+ ],
+ "ablasyon_lin": [
+  {
+   "deneme": "Tüm ön işleme (referans)",
+   "rmse": 187035.6478,
+   "rmse_std": 27737.8573,
+   "mae": 96289.5157,
+   "r2": 0.8723,
+   "fark_rmse": 0.0,
+   "kotulesen_kat": 0
+  },
+  {
+   "deneme": "Hedefte log dönüşümü yok",
+   "rmse": 274663.4621,
+   "rmse_std": 41496.2234,
+   "mae": 139953.9707,
+   "r2": 0.7282,
+   "fark_rmse": 87627.8144,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "One-hot yerine sıra kodlama",
+   "rmse": 255348.0701,
+   "rmse_std": 39593.2102,
+   "mae": 116433.8431,
+   "r2": 0.7611,
+   "fark_rmse": 68312.4224,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "Marka özelliği yok",
+   "rmse": 232200.9264,
+   "rmse_std": 33116.7647,
+   "mae": 113686.5998,
+   "r2": 0.8014,
+   "fark_rmse": 45165.2787,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "Ölçekleme yok",
+   "rmse": 223455.2978,
+   "rmse_std": 34782.4316,
+   "mae": 104014.4581,
+   "r2": 0.818,
+   "fark_rmse": 36419.65,
+   "kotulesen_kat": 5
+  },
+  {
+   "deneme": "Medyan yerine ortalama ile doldurma",
+   "rmse": 185434.1926,
+   "rmse_std": 27575.5559,
+   "mae": 96241.6962,
+   "r2": 0.8744,
+   "fark_rmse": -1601.4552,
+   "kotulesen_kat": 0
+  },
+  {
+   "deneme": "0 kmpl/bhp düzeltmesi yok",
+   "rmse": 186615.0388,
+   "rmse_std": 27439.6321,
+   "mae": 96239.721,
+   "r2": 0.8729,
+   "fark_rmse": -420.6089,
+   "kotulesen_kat": 1
+  },
+  {
+   "deneme": "km/kg birim düzeltmesi yok",
+   "rmse": 187714.419,
+   "rmse_std": 27331.625,
+   "mae": 96408.3125,
+   "r2": 0.8715,
+   "fark_rmse": 678.7712,
+   "kotulesen_kat": 5
+  }
+ ],
+ "olcek_kosul": {
+  "olcekli": {
+   "kosul_sayisi": 400.57769343332296,
+   "rmse_numpy": 235888.10831175497,
+   "rmse_sklearn": 235888.10831175512
+  },
+  "olceksiz": {
+   "kosul_sayisi": 64149783.364171386,
+   "rmse_numpy": 235888.10830805724,
+   "rmse_sklearn": 235888.1083096849
+  }
+ },
+ "ogrenme": [
+  {
+   "oran": 0.1,
+   "n": 443,
+   "egitim_rmse": 105856.11,
+   "dogrulama_rmse": 253985.31,
+   "dogrulama_std": 47402.17
+  },
+  {
+   "oran": 0.25,
+   "n": 1108,
+   "egitim_rmse": 104239.84,
+   "dogrulama_rmse": 222856.99,
+   "dogrulama_std": 45899.16
+  },
+  {
+   "oran": 0.5,
+   "n": 2216,
+   "egitim_rmse": 86597.18,
+   "dogrulama_rmse": 205248.07,
+   "dogrulama_std": 34345.16
+  },
+  {
+   "oran": 0.75,
+   "n": 3324,
+   "egitim_rmse": 80141.54,
+   "dogrulama_rmse": 192026.87,
+   "dogrulama_std": 37180.37
+  },
+  {
+   "oran": 1.0,
+   "n": 4432,
+   "egitim_rmse": 75979.5,
+   "dogrulama_rmse": 177658.76,
+   "dogrulama_std": 38170.34
+  }
+ ],
+ "ogrenme_lin": [
+  {
+   "n": 443,
+   "egitim_rmse": 157351.8,
+   "dogrulama_rmse": 212717.5
+  },
+  {
+   "n": 1108,
+   "egitim_rmse": 177716.5,
+   "dogrulama_rmse": 199726.7
+  },
+  {
+   "n": 2216,
+   "egitim_rmse": 174264.3,
+   "dogrulama_rmse": 204008.8
+  },
+  {
+   "n": 3324,
+   "egitim_rmse": 174268.3,
+   "dogrulama_rmse": 192832.5
+  },
+  {
+   "n": 4432,
+   "egitim_rmse": 179390.6,
+   "dogrulama_rmse": 187034.2
+  }
+ ],
+ "dogrulama_egrisi": [
+  {
+   "max_depth": 2,
+   "egitim_rmse": 410281.3,
+   "dogrulama_rmse": 410225.4
+  },
+  {
+   "max_depth": 4,
+   "egitim_rmse": 258711.8,
+   "dogrulama_rmse": 268715.9
+  },
+  {
+   "max_depth": 6,
+   "egitim_rmse": 179340.1,
+   "dogrulama_rmse": 212222.9
+  },
+  {
+   "max_depth": 8,
+   "egitim_rmse": 128685.6,
+   "dogrulama_rmse": 187713.5
+  },
+  {
+   "max_depth": 10,
+   "egitim_rmse": 104365.0,
+   "dogrulama_rmse": 179756.1
+  },
+  {
+   "max_depth": 12,
+   "egitim_rmse": 90394.3,
+   "dogrulama_rmse": 177262.4
+  },
+  {
+   "max_depth": 15,
+   "egitim_rmse": 81365.2,
+   "dogrulama_rmse": 177057.5
+  },
+  {
+   "max_depth": 20,
+   "egitim_rmse": 77327.6,
+   "dogrulama_rmse": 176675.4
+  },
+  {
+   "max_depth": 30,
+   "egitim_rmse": 77294.0,
+   "dogrulama_rmse": 176253.7
+  },
+  {
+   "max_depth": "sınırsız",
+   "egitim_rmse": 77279.2,
+   "dogrulama_rmse": 176067.2
+  }
+ ],
+ "hata_aralik": [
+  {
+   "fiyat_dilimi": "En ucuz %20",
+   "n": 280,
+   "fiyat_medyan": 145000.0,
+   "mae": 34587.0,
+   "rmse": 45848.0,
+   "medyan_yuzde": 21.0,
+   "ort_isaretli": 16950.4
+  },
+  {
+   "fiyat_dilimi": "2. dilim",
+   "n": 309,
+   "fiyat_medyan": 300000.0,
+   "mae": 48481.3,
+   "rmse": 63658.3,
+   "medyan_yuzde": 13.4,
+   "ort_isaretli": 7043.9
+  },
+  {
+   "fiyat_dilimi": "3. dilim",
+   "n": 243,
+   "fiyat_medyan": 425000.0,
+   "mae": 61023.0,
+   "rmse": 80648.3,
+   "medyan_yuzde": 11.9,
+   "ort_isaretli": 10645.2
+  },
+  {
+   "fiyat_dilimi": "4. dilim",
+   "n": 297,
+   "fiyat_medyan": 590000.0,
+   "mae": 79207.3,
+   "rmse": 108358.3,
+   "medyan_yuzde": 10.3,
+   "ort_isaretli": -11270.3
+  },
+  {
+   "fiyat_dilimi": "En pahalı %20",
+   "n": 257,
+   "fiyat_medyan": 900000.0,
+   "mae": 149559.4,
+   "rmse": 251028.3,
+   "medyan_yuzde": 10.7,
+   "ort_isaretli": -81025.3
+  }
+ ],
+ "pahali_kare_payi": 70.09751232406639,
+ "en_buyuk10_kare_payi": 45.554012737908465,
+ "kotu_esik": 36.79996364462549,
+ "kotu_karsilastirma": {
+  "kötü (%10)": {
+   "yıl medyanı": 2011.0,
+   "km medyanı": 80000.0,
+   "bayi satışı %": 5.0,
+   "nadir marka % (eğitimde <30)": 1.4,
+   "teknik bilgisi eksik %": 7.2,
+   "fazla tahmin %": 72.7,
+   "gerçek fiyat medyanı": 190000.0
+  },
+  "diğer (%90)": {
+   "yıl medyanı": 2015.0,
+   "km medyanı": 65000.0,
+   "bayi satışı %": 10.7,
+   "nadir marka % (eğitimde <30)": 0.8,
+   "teknik bilgisi eksik %": 2.1,
+   "fazla tahmin %": 46.1,
+   "gerçek fiyat medyanı": 438999.0
+  }
+ },
+ "hata_seller_type": [
+  {
+   "seller_type": "Dealer",
+   "n": 133,
+   "medyan_yuzde": 11.4
+  },
+  {
+   "seller_type": "Individual",
+   "n": 1246,
+   "medyan_yuzde": 13.0
+  },
+  {
+   "seller_type": "Trustmark Dealer",
+   "n": 7,
+   "medyan_yuzde": 12.3
+  }
+ ],
+ "hata_eksik_kayit": [
+  {
+   "eksik_kayit": "False",
+   "n": 1350,
+   "medyan_yuzde": 12.7
+  },
+  {
+   "eksik_kayit": "True",
+   "n": 36,
+   "medyan_yuzde": 23.9
+  }
+ ],
+ "hata_nadir_marka": [
+  {
+   "nadir_marka": "False",
+   "n": 1374,
+   "medyan_yuzde": 12.8
+  },
+  {
+   "nadir_marka": "True",
+   "n": 12,
+   "medyan_yuzde": 15.1
+  }
+ ],
+ "hata_yil": [
+  {
+   "yil_grubu": "≤2008",
+   "n": 164,
+   "medyan_yuzde": 23.5,
+   "fazla_tahmin": 53.0
+  },
+  {
+   "yil_grubu": "2009-12",
+   "n": 347,
+   "medyan_yuzde": 17.1,
+   "fazla_tahmin": 49.0
+  },
+  {
+   "yil_grubu": "2013-16",
+   "n": 505,
+   "medyan_yuzde": 12.2,
+   "fazla_tahmin": 49.3
+  },
+  {
+   "yil_grubu": "2017-20",
+   "n": 370,
+   "medyan_yuzde": 8.7,
+   "fazla_tahmin": 45.9
+  }
+ ],
+ "en_kotu": [
+  {
+   "isim": "BMW X7 xDrive 30d DPE",
+   "year": 2020,
+   "seller_type": "Individual",
+   "gercek": 7200000,
+   "tahmin": 5226607.0,
+   "yuzde": 27.0
+  },
+  {
+   "isim": "Volvo S90 D4 Inscription BSIV",
+   "year": 2019,
+   "seller_type": "Individual",
+   "gercek": 5500000,
+   "tahmin": 3922923.0,
+   "yuzde": 29.0
+  },
+  {
+   "isim": "Land Rover Freelander 2 TD4 HSE",
+   "year": 2013,
+   "seller_type": "Dealer",
+   "gercek": 1650000,
+   "tahmin": 639464.0,
+   "yuzde": 61.0
+  },
+  {
+   "isim": "Mercedes-Benz New C-Class C 220 CDI Elegance MT",
+   "year": 2018,
+   "seller_type": "Dealer",
+   "gercek": 2950000,
+   "tahmin": 1956498.0,
+   "yuzde": 34.0
+  },
+  {
+   "isim": "Lexus ES 300h",
+   "year": 2019,
+   "seller_type": "Dealer",
+   "gercek": 5150000,
+   "tahmin": 4414216.0,
+   "yuzde": 14.0
+  },
+  {
+   "isim": "BMW 5 Series 520d Sedan",
+   "year": 2008,
+   "seller_type": "Individual",
+   "gercek": 890000,
+   "tahmin": 199934.0,
+   "yuzde": 78.0
+  }
+ ],
+ "polinom": [
+  {
+   "alpha": 1,
+   "rmse": 420026.783,
+   "rmse_std": 455304.599,
+   "mae": 97733.875,
+   "r2": -0.183
+  },
+  {
+   "alpha": 3,
+   "rmse": 428281.139,
+   "rmse_std": 485354.206,
+   "mae": 98314.588,
+   "r2": -0.286
+  },
+  {
+   "alpha": 10,
+   "rmse": 446940.788,
+   "rmse_std": 568242.49,
+   "mae": 99538.842,
+   "r2": -0.593
+  },
+  {
+   "alpha": 30,
+   "rmse": 580156.5,
+   "rmse_std": 696192.846,
+   "mae": 105756.439,
+   "r2": -1.513
+  }
+ ],
+ "polinom_patlama": {
+  "alpha": 30,
+  "isim": "Mahindra XUV500 W6 2WD",
+  "year": 2012,
+  "kmpl": 15.1,
+  "bhp": 140.0,
+  "gercek": 500000.0,
+  "tahmin": 65428298.943001814,
+  "km": 1500000.0,
+  "km_z": 28.91791792603073
+ },
+ "ek_adimlar": [
+  {
+   "deneme": "Son model",
+   "rmse": 187035.6478,
+   "mae": 96289.5157,
+   "r2": 0.8723,
+   "fark_rmse": 0.0,
+   "iyilesen_kat": 0
+  },
+  {
+   "deneme": "+ km kırpma ve log",
+   "rmse": 184962.958,
+   "mae": 96779.959,
+   "r2": 0.8752,
+   "fark_rmse": -2072.6897,
+   "iyilesen_kat": 4
+  },
+  {
+   "deneme": "+ eksik göstergesi",
+   "rmse": 187441.1154,
+   "mae": 96406.4898,
+   "r2": 0.8718,
+   "fark_rmse": 405.4676,
+   "iyilesen_kat": 1
+  }
+ ],
+ "rf_km_kirpma": {
+  "rmse": 176067.16135109332,
+  "rmse_km": 177723.0910373922,
+  "mae": 80436.82405610272,
+  "mae_km": 80706.23034746316,
+  "fark_rmse": 1655.929686298885,
+  "iyilesen_kat": 1
+ },
+ "sizinti": [
+  {
+   "duzen": "Bu çalışma (tekrar silinmiş, aykırılar tutulmuş)",
+   "test_n": 1386,
+   "r2": 0.924,
+   "rmse": 129108.9685,
+   "mae": 73199.8576
+  },
+  {
+   "duzen": "Tekrarlar silinmeden bölme",
+   "test_n": 1626,
+   "r2": 0.9736,
+   "rmse": 131640.1361,
+   "mae": 64762.263
+  },
+  {
+   "duzen": "Aykırı satırlar tüm veriden silinmiş",
+   "test_n": 1287,
+   "r2": 0.8904,
+   "rmse": 81803.7147,
+   "mae": 58123.8907
+  }
+ ],
+ "sizinti_ortak": 322,
+ "aykiri_silinen": 495,
+ "seri_cv": {
+  "rmse": 176392.38054917188,
+  "mae": 79412.24427356417,
+  "r2": 0.883705392622035
+ },
+ "seri_sayisi": 210
+}
